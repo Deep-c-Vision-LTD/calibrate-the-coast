@@ -1,0 +1,14 @@
+# Python 3.12; the versions the study ran with
+numpy==2.4.6
+scipy==1.17.1
+opencv-python==4.13.0.92
+# networks and the study scripts
+torch==2.12.0
+torchvision==0.27.0
+ultralytics==8.4.66
+scikit-learn==1.8.0
+pandas==2.3.3
+pillow==12.2.0
+matplotlib==3.10.9
+# tests
+pytest==9.0.3
